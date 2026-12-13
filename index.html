@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090713">
+    <meta name="description" content="A constellation of all the reasons I love you.">
+    <title>A constellation of my love</title>
+    <link rel="stylesheet" href="styles.css?v=11">
+    <script src="script.js?v=14" defer></script>
+  </head>
+  <body>
+    <main class="universe" id="universe">
+      <div class="space-glow" aria-hidden="true"></div>
+      <div class="dust" id="dust" aria-hidden="true"></div>
+      <div class="shooting-star" id="shooting-star" aria-hidden="true"></div>
+
+      <section class="star-field" id="star-field" aria-label="A galaxy of love notes"></section>
+
+      <div class="topbar" id="topbar" aria-live="polite">
+        <a class="wordmark" href="#" aria-label="A universe made from my love">YOU, IN EVERY STAR</a>
+        <div class="discovery-count">
+          <span class="count-orbit" aria-hidden="true">✦</span>
+          <span><strong id="discovered-count">0</strong><span class="count-divider"> / </span><span id="total-count">42</span> discovered</span>
+        </div>
+      </div>
+
+      <div class="explore-note" id="explore-note">
+        <span aria-hidden="true">✧</span> A whole constellation of reasons why i loaf you  <span aria-hidden="true">✧</span>
+      </div>
+
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">
+        <span class="sound-icon" aria-hidden="true">♫</span>
+        <span id="sound-label">Sound off · tap to listen</span>
+      </button>
+
+      <audio
+        id="song"
+        src="using-you.mp3"
+        preload="metadata"
+        loop
+        hidden
+      ></audio>
+
+      <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-content">
+          <span class="eyebrow"><span aria-hidden="true">✧</span> FOR MY FAVOURITE LIL BUNNY(the only bunny) <span aria-hidden="true">✧</span></span>
+          <h1 id="welcome-title">A constellation<br>of <em>my love.</em></h1>
+          <p class="welcome-subtitle">Out of all the stars in the night sky,<br>I found my favourite.</p>
+          <button class="explore-button" id="explore-button" type="button">
+            <span>Explore our universe</span><span class="button-heart" aria-hidden="true">♡</span>
+          </button>
+          <p class="welcome-footnote">best explored one star at a time :3</p>
+        </div>
+        <div class="welcome-orbit orbit-one" aria-hidden="true"></div>
+        <div class="welcome-orbit orbit-two" aria-hidden="true"></div>
+        <div class="welcome-star" aria-hidden="true">✦</div>
+      </section>
+
+      <section class="message-layer" id="message-layer" aria-hidden="true">
+        <button class="backdrop" id="backdrop" type="button" aria-label="Close message"></button>
+        <article class="message-card" id="message-card" role="dialog" aria-modal="true" aria-labelledby="message-title" aria-describedby="message-body">
+          <button class="close-button" id="close-message" type="button" aria-label="Close message">×</button>
+          <div class="card-ornament" aria-hidden="true"><span>✧</span><i></i><span>✦</span><i></i><span>✧</span></div>
+          <p class="card-kicker" id="card-kicker">A LITTLE REASON</p>
+          <h2 id="message-title"></h2>
+          <p class="message-body" id="message-body"></p>
+          <div class="card-bottom">
+            <span class="card-progress" id="card-progress"></span>
+            <button class="next-button" id="next-message" type="button">
+              <span>Find another reason</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <section class="surprise-layer" id="surprise-layer" aria-hidden="true">
+        <div class="surprise-card" role="dialog" aria-modal="true" aria-labelledby="surprise-title">
+          <span class="surprise-sparkle" aria-hidden="true">✧</span>
+          <p class="card-kicker">youve collected all the reasons!</p>
+          <h2 id="surprise-title">And still, my favourite<br>part of the universe is <em>you.</em></h2>
+          <p class="surprise-copy">Every star has a reason. None of them could ever hold all of them.</p>
+          <div class="surprise-signoff">Always yours <span aria-hidden="true">♡</span></div>
+          <button class="surprise-close" id="close-surprise" type="button">Stay among the stars</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
